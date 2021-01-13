@@ -1,0 +1,1 @@
+[东方comic](https://comic.touhou-project.icu/)
